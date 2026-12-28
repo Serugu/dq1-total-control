@@ -1,0 +1,17 @@
+ROUTE={}
+ROUTE.throne="right down down down down right right right right"
+ROUTE.out="right right down down down left down down down down down down down down down down right right right down down down down down down down down down"
+ROUTE.ow="left left left left left left left left left up up up up up up up up up up up up up up left up left up left left left up left left up up left up left left up left left left left left left left left left left left left left left down down down down down down down down down left left left left left down down down down down down down down down down down down down down down down down down down down down left down left down down down right right right right right right right right right right right right right right right down right right down right right right right right right right up right right"
+ROUTE.c16a="right right up up right right up up left left left left up up up right right right down right right right right right up right right right right right down down down down down"
+ROUTE.c16b="up up up up up left left left down down down down down left left left left"
+ROUTE.c17a="right right right right down down down down"
+ROUTE.c17b="up up up up up up up up up left left left left left left left down down"
+ROUTE.c17c="left"
+ROUTE.c17d="right up up right right down down down left down down down down down right right down down down right right down down left left left left left left left left up up up up right up up up"
+ROUTE.stone="right right down down down left left down down down down down down down left left up up up up up up up up up up up up up right right right right right right right right right right right right right down down down right right right right right right up up right right up right right right down down down down down down down down down down down down down down down down down down down down down down down down down"
+ROUTE.room="right right down down down left left down down down down down down down left left up up up up up up up up up up up up up right right right right right right right right right right right right right down down down right right right right right right right down down down down down down down down down down"
+ROUTE.roomout="up up up up up up up up up left left left left left left left up up up left left up left left left left left left left left left left left down down down down down down down down down down down down down right right right down down down right right right down down down down down down down down down"
+ROUTE.room2stone="up up up up up up up up up left up up up right right up right right right down down down down down down down down down down down down down down down down down down down down down down down down down"
+ROUTE.chest="right right down down down right down right right up up up left"
+DOOR={["4,18,6"]=true,["4,4,13"]=true,["5,4,7"]=true}
+ROUTE.ow2="left left left left left left left left left up up up up up up up up up up up up up up left up left up left left left up left left up up left up left left up left left left left left left left left left left left left left left down down down down down down down down down left left left left left down down down down down down down down down down down down down down down down down down down down down left down left down down down right right right right right right right up right right right right right right down right right down right right down right right right right right right right up right right"
