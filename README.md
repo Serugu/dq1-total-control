@@ -6,7 +6,9 @@
 
 A proof of concept for arbitrary code execution in the Japanese Famicom version of *Dragon Quest*. From power-on, scripted input on controller port 1 and one console reset take over the CPU, load a 630-byte bullet hell game into RAM, and play it.
 
-![The bullet hell running inside Dragon Quest](docs/bullet-hell.png)
+[![The bullet hell running inside Dragon Quest](docs/bullet-hell.png)](https://www.youtube.com/watch?v=ZQTiNLVKrdM)
+
+**[Watch the video on YouTube](https://www.youtube.com/watch?v=ZQTiNLVKrdM)**
 
 ## Thanks
 

@@ -6,7 +6,9 @@
 
 ファミコン日本版『ドラゴンクエスト』における任意コード実行の概念実証（PoC）である。電源投入から、1P コントローラーへのスクリプト入力と本体リセット1回だけで CPU の制御を奪い、630バイトの弾幕ゲームを RAM に送り込んで遊ぶ。
 
-![ドラゴンクエストの中で動く弾幕ゲーム](docs/bullet-hell.png)
+[![ドラゴンクエストの中で動く弾幕ゲーム](docs/bullet-hell.png)](https://www.youtube.com/watch?v=ZQTiNLVKrdM)
+
+**[YouTube で動画を見る](https://www.youtube.com/watch?v=ZQTiNLVKrdM)**
 
 ## 先行研究への感謝
 
